@@ -1,0 +1,21 @@
+Customer ID,Age,Gender,Item Purchased,Category,Purchase Amount(usd),Location,Size,Color,Season,Review rating,Subscription,Shipping Type,Discount Applied,Promo code use,Previous purchase,Payment Method,Frequency of Purchase
+1,25,Female,Blouse,Clothing,252,Chennai,M,Purple,Winter,4.5,Yes,Express,Yes,Yes,14,Venmo,Fortnightly
+2,34,Male,Jeans,Clothing,455,Coimbatore,L,Red,Spring,4.1,No,Standard,No,No,5,Cash,Weekly
+3,21,Female,T-Shirt,Clothing,125,Bangalore,S,Black,Summer,3.8,Yes,Free Ship,Yes,Yes,8,Card,Monthly
+4,45,Male,Shoes,Footwear,899,Delhi,XL,White,Winter,4.9,Yes,Express,Yes,Yes,20,UPI,Weekly
+5,29,Female,Sweater,Clothing,650,Mumbai,M,Pink,Fall,4.2,No,Standard,No,No,6,Cash,Monthly
+6,38,Male,Jacket,Clothing,1200,Hyderabad,L,Brown,Winter,4.6,Yes,2-Day,Yes,Yes,11,Card,Fortnightly
+7,19,Female,Skirt,Clothing,300,Pune,S,Blue,Summer,3.9,No,Free Ship,No,No,2,UPI,Rarely
+8,52,Male,Watch,Accessories,2500,Kolkata,One Size,Black,Spring,4.8,Yes,Express,Yes,Yes,18,Card,Weekly
+9,41,Female,Handbag,Accessories,1800,Jaipur,M,Red,Fall,4.4,Yes,Standard,Yes,Yes,10,UPI,Monthly
+10,33,Male,Sandals,Footwear,700,Trichy,L,Brown,Summer,4,No,Free Ship,No,No,4,Cash,Occasionally
+11,27,Female,Kurti,Clothing,540,Madurai,M,Green,Summer,4.3,Yes,Standard,Yes,No,7,UPI,Monthly
+12,36,Male,Formal Shirt,Clothing,899,Salem,L,Blue,Spring,4.6,Yes,Express,Yes,Yes,12,Card,Weekly
+13,23,Female,Heels,Footwear,1200,Erode,M,Black,Fall,4.1,No,Standard,No,No,3,Cash,Occasionally
+14,48,Male,Sunglasses,Accessories,1500,Vellore,One Size,Brown,Summer,4.7,Yes,Free Ship,Yes,Yes,16,UPI,Monthly
+15,31,Female,Jeans,Clothing,1100,Tirunelveli,L,Blue,Winter,4.4,Yes,2-Day,Yes,Yes,9,Card,Fortnightly
+16,54,Male,Loafers,Footwear,2300,Thanjavur,XL,Black,Winter,4.8,Yes,Express,Yes,Yes,22,Card,Weekly
+17,22,Female,Top,Clothing,350,Karur,S,Yellow,Summer,3.9,No,Free Ship,No,No,1,Cash,Rarely
+18,40,Male,Belt,Accessories,650,Nagercoil,M,Black,Fall,4.2,Yes,Standard,Yes,No,8,UPI,Monthly
+19,28,Female,Handbag,Accessories,2100,Kanchipuram,M,Red,Spring,4.5,Yes,Express,Yes,Yes,13,Card,Fortnightly
+20,35,Male,Running Shoes,Footwear,3200,Hosur,L,White,Summer,4.9,Yes,2-Day,Yes,Yes,19,UPI,Weekly
